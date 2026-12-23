@@ -1,0 +1,6 @@
+{
+  "name": "VoxBridge",
+  "description": "Real-time voice translator with automatic language detection, continuous speech recognition, and downloadable offline language packs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,112 @@
+<resources>
+    <string name="app_name">VoxBridge</string>
+
+    <!-- Navigation -->
+    <string name="nav_live">Live</string>
+    <string name="nav_packs">Packs</string>
+    <string name="nav_history">History</string>
+
+    <!-- Common -->
+    <string name="cd_swap_languages">Swap source and target languages</string>
+    <string name="cd_speak_translation">Speak translation aloud</string>
+    <string name="cd_stop_speaking">Stop speaking</string>
+    <string name="cd_copy_text">Copy text</string>
+    <string name="cd_share_translation">Share translation</string>
+    <string name="cd_bookmark_translation">Save to favorites</string>
+    <string name="cd_unbookmark_translation">Remove from favorites</string>
+    <string name="cd_clear_text">Clear current transcript</string>
+    <string name="cd_start_listening">Start live listening</string>
+    <string name="cd_stop_listening">Stop listening</string>
+    <string name="cd_type_input">Type text to translate</string>
+    <string name="cd_settings">Voice and translation settings</string>
+    <string name="cd_fullscreen_card">Show translation large</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_delete">Delete</string>
+    <string name="cd_download_pack">Download offline language pack</string>
+    <string name="cd_delete_pack">Remove offline language pack</string>
+    <string name="cd_search">Search</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_acoustic_banner">Acoustic wave illustration representing offline voice packs</string>
+
+    <!-- Live Screen -->
+    <string name="live_tagline">ON-DEVICE VOICE TRANSLATOR</string>
+    <string name="auto_detect">Auto-detect</string>
+    <string name="listening_now">Listening live…</string>
+    <string name="translating_now">Translating…</string>
+    <string name="downloading_needed_pack">Downloading language pack…</string>
+    <string name="tap_mic_prompt">Tap the microphone and speak naturally in any language</string>
+    <string name="mode_single">Live Mic</string>
+    <string name="mode_split">Conversation</string>
+    <string name="offline_ready">Offline ready</string>
+    <string name="pack_needed">Pack needed</string>
+    <string name="download_pack_cta">Get pack</string>
+    <string name="session_feed_title">This session</string>
+    <string name="continuous_badge">Continuous</string>
+    <string name="type_dialog_title">Type to translate</string>
+    <string name="type_dialog_hint">Enter a phrase or sentence…</string>
+    <string name="translate_button">Translate</string>
+    <string name="cancel_button">Cancel</string>
+    <string name="speaker_a_label">Speaker A</string>
+    <string name="speaker_b_label">Speaker B</string>
+    <string name="tap_to_speak">Tap to speak</string>
+    <string name="flip_speaker_b">Flip top card</string>
+    <string name="mic_permission_title">Microphone access needed</string>
+    <string name="mic_permission_body">VoxBridge listens to speech directly on your device for live translation. Audio is never uploaded by VoxBridge.</string>
+    <string name="grant_permission">Allow Mic</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="copied_snackbar">Copied to clipboard</string>
+    <string name="speech_unavailable_msg">Speech recognition service is unavailable on this device. You can still type to translate.</string>
+
+    <!-- Settings Sheet -->
+    <string name="settings_title">Voice &amp; Engine Settings</string>
+    <string name="setting_continuous_title">Continuous listening</string>
+    <string name="setting_continuous_desc">Automatically resume listening after each phrase</string>
+    <string name="setting_auto_speak_title">Auto-speak translations</string>
+    <string name="setting_auto_speak_desc">Read translated output aloud automatically</string>
+    <string name="setting_prefer_offline_title">Prefer offline speech engine</string>
+    <string name="setting_prefer_offline_desc">Use on-device recognition when installed</string>
+    <string name="setting_wifi_only_title">Download packs on Wi-Fi only</string>
+    <string name="setting_wifi_only_desc">Prevent mobile data usage for language models</string>
+    <string name="setting_speech_rate_title">Playback speed</string>
+    <string name="setting_system_voice_title">System Speech &amp; TTS Packs</string>
+    <string name="setting_system_voice_desc">Manage Android offline voice data for speech &amp; playback</string>
+    <string name="open_tts_settings">TTS Voices</string>
+    <string name="open_voice_settings">Voice Input</string>
+
+    <!-- Packs Screen -->
+    <string name="packs_title">Offline Packs</string>
+    <string name="packs_subtitle">Translate 100% offline once downloaded</string>
+    <string name="packs_search_hint">Search 59 languages…</string>
+    <string name="filter_all">All</string>
+    <string name="filter_downloaded">Downloaded</string>
+    <string name="filter_popular">Popular</string>
+    <string name="packs_installed_label">INSTALLED</string>
+    <string name="packs_storage_label">EST. STORAGE</string>
+    <string name="packs_available_label">LANGUAGES</string>
+    <string name="packs_always_ready">Built-in</string>
+    <string name="packs_offline_badge">On device</string>
+    <string name="packs_downloading">Downloading…</string>
+    <string name="packs_empty_downloaded">No offline packs downloaded yet. Tap download on any language below to translate without internet.</string>
+    <string name="packs_empty_search">No languages match your search.</string>
+    <string name="delete_pack_title">Remove language pack?</string>
+    <string name="delete_pack_message">Remove %1$s from this device? You can re-download it anytime when online.</string>
+    <string name="remove_button">Remove</string>
+    <string name="packs_device_note">Translation models work completely offline after download (~30 MB each). For offline microphone recognition and spoken voices, install Android system voice packs in Settings.</string>
+
+    <!-- History Screen -->
+    <string name="history_title">History &amp; Saved</string>
+    <string name="history_search_hint">Search translations…</string>
+    <string name="history_filter_all">All History</string>
+    <string name="history_filter_favorites">Favorites</string>
+    <string name="history_empty_title">No translations yet</string>
+    <string name="history_empty_desc">Speak on the Live screen or type a phrase to build your offline history.</string>
+    <string name="history_empty_favorites_title">No favorites saved</string>
+    <string name="history_empty_favorites_desc">Tap the bookmark icon on any translation to keep essential phrases handy offline.</string>
+    <string name="clear_history_title">Clear history?</string>
+    <string name="clear_history_message">This deletes non-favorited translations. Your saved favorites will stay safe.</string>
+    <string name="clear_button">Clear</string>
+    <string name="cd_clear_history">Clear non-favorite history</string>
+    <string name="fullscreen_hint">Tap anywhere or close to return</string>
+    <string name="language_picker_title_source">Speak from</string>
+    <string name="language_picker_title_target">Translate to</string>
+</resources>
